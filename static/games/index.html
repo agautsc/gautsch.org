@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap">
 <!-- Each game's name is set in that game's own typeface. text= trims each font to the letters in the names. -->
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Lilita+One&family=Instrument+Serif&family=Gaegu:wght@700&text=Bro!MathJackMosquitoKeysDogHGNwYrkExcite%20&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Lilita+One&family=Instrument+Serif&family=Gaegu:wght@700&text=SnowGlobeBro!MathJackMosquitoKeysDogHGNwYrkExcite%20&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&text=The%20FlyTurkeyEscape2%3AMz&display=swap">
 <style>
 :root{
@@ -77,6 +77,8 @@ h1{margin:0;font:800 clamp(56px,12vw,96px)/.9 "Baloo 2",system-ui,sans-serif;let
 /* Each card wears its game's colors and type. */
 .bro{--bg:#0a0b1f;--fg:#f2f1ff;--mu:#a9abd6;--chip:rgb(242 241 255 / .3);--frame:#2a3aa8;--btn:#ffd84a;--btn-fg:#14143a}
 .bro h2{font:24px/1.25 "Press Start 2P",ui-monospace,monospace;color:#ffd84a;text-shadow:3px 3px 0 #3a5cff}
+.snow{--bg:#182657;--fg:#fff;--mu:#d1e5ff;--chip:rgb(209 229 255 / .4);--frame:#8edaff;--btn:#ffdc54;--btn-fg:#162052}
+.snow h2{font:40px/1 "Lilita One","Baloo 2",system-ui,sans-serif;color:#ffdf58}
 .jack{--bg:#133d2f;--fg:#fbf6ea;--mu:#bcd3c7;--chip:rgb(251 246 234 / .3);--frame:rgb(251 246 234 / .16);--btn:#f2b53e;--btn-fg:#1d1609}
 .jack h2{font:34px/1 "Lilita One","Baloo 2",system-ui,sans-serif;color:#f2b53e;text-shadow:0 3px 0 #b07d1c}
 .keys{--bg:#e8836a;--fg:#221d1a;--mu:#3f302a;--chip:rgb(34 29 26 / .35);--frame:rgb(34 29 26 / .22);--btn:#221d1a;--btn-fg:#f4f0e6}
@@ -131,6 +133,18 @@ footer a{color:var(--ink)}
   </header>
 
   <ul class="shelf">
+    <li>
+      <article class="game snow">
+        <a class="art" href="/snow-globe/" tabindex="-1" aria-hidden="true"><img src="snow-globe.webp" width="800" height="1000" alt=""></a>
+        <div class="info">
+          <h2>Snow Globe</h2>
+          <p class="hook">Can a kid on a sled beat a flying ghost? Pick a fighter and step inside the globe. Watch your feet. Deewee might be digging under you.</p>
+          <ul class="facts"><li>6 fighters</li><li>1 or 2 players</li><li>Touch or keyboard</li></ul>
+          <p class="credit">Murphy drew and colored all six fighters and gave each one powers and weaknesses.</p>
+          <div class="actions"><a class="play" href="/snow-globe/">Play Snow Globe</a></div>
+        </div>
+      </article>
+    </li>
     <li>
       <article class="game bro">
         <a class="art" href="/bro/" tabindex="-1" aria-hidden="true"><img src="bro.webp" width="800" height="1000" alt=""></a>

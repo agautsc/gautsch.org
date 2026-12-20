@@ -11,6 +11,7 @@
   window.__gameSwitcher = true;
 
   var GAMES = [
+    { path: '/snow-globe/',     name: 'Snow Globe',       art: 'snow-globe.webp',    color: '#263f88' },
     { path: '/bro/',            name: 'Bro!',             art: 'bro.webp',           color: '#3a5cff' },
     { path: '/math-jack/',      name: 'Math Jack',        art: 'math-jack.webp',     color: '#2f8a66' },
     { path: '/math-picture/',   name: 'Math Picture',     art: 'math-picture.webp',  color: '#3f9ded' },
